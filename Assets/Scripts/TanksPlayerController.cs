@@ -57,7 +57,19 @@ public class TanksPlayerController : MonoBehaviour
         else if (Input.GetKeyDown(KeyCode.B))
         {
             // Disparo: instanciamos unha bala na posición e rotación de `gun`.
-            Instantiate(bulletObj, gun.position, gun.rotation);
+            //Instantiate(bulletObj, gun.position, gun.rotation);
+            shootBullet();
         }
     }
+
+    void shootBullet()
+    {
+        GameObject shell = Instantiate(bulletObj, gun.transform.position, gun.transform.rotation);
+        shell.GetComponent<Rigidbody>().linearVelocity = speed * transGun.forward;
+
+
+
+    }
+
+
 }
