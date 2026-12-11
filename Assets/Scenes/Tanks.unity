@@ -182,7 +182,7 @@ MonoBehaviour:
   rotationSpeed: 100
   transGun: {fileID: 1974382808}
   gun: {fileID: 1552892052}
-  bulletObj: {fileID: 5109268076672165372, guid: f51e72a640f705a41b58f1d4a283e2c0, type: 3}
+  bulletObj: {fileID: 5109268076672165372, guid: c39b6c2bf86794c4e853b410825c29eb, type: 3}
 --- !u!65 &620903249
 BoxCollider:
   m_ObjectHideFlags: 0
